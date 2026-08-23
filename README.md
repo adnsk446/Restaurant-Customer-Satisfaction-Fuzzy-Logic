@@ -327,11 +327,6 @@ restaurant-fuzzy-project/
 ├── tests.py
 ├── requirements.txt
 ├── README.md
-│
-├── data/
-│
-└── notebooks/
-    └── original_notebook.ipynb
 ```
 
 ### `app.py`
