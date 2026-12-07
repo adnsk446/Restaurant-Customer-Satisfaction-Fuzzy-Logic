@@ -1,5 +1,9 @@
 # 🍽️ Restaurant Customer Satisfaction Using Fuzzy Logic
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://restaurant-customer-satisfaction-fuzzy-adnan.streamlit.app/)
+
+**Live Demo:** [https://restaurant-customer-satisfaction-fuzzy-adnan.streamlit.app/](https://restaurant-customer-satisfaction-fuzzy-adnan.streamlit.app/)
+
 > **How satisfied is a customer after a restaurant experience?**
 > Instead of relying on a simple average, this project uses **Fuzzy Logic** to model the uncertainty and vagueness involved in human satisfaction.
 
@@ -361,6 +365,8 @@ Contains the original research and experimentation with the fuzzy system and dif
 ---
 
 # 🚀 Getting Started
+
+**Try the Live App:** [https://restaurant-customer-satisfaction-fuzzy-adnan.streamlit.app/](https://restaurant-customer-satisfaction-fuzzy-adnan.streamlit.app/)
 
 ## 1. Clone the Repository
 
