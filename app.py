@@ -74,9 +74,9 @@ for i, (key, label, help_text) in enumerate(SLIDER_SPECS):
 
 btn_col1, btn_col2 = st.columns([3, 1])
 with btn_col1:
-    calculate_clicked = st.button("✨ Calculate Satisfaction", type="primary", use_container_width=True)
+    calculate_clicked = st.button("✨ Calculate Satisfaction", type="primary", width="stretch")
 with btn_col2:
-    reset_clicked = st.button("↺ Reset", use_container_width=True)
+    reset_clicked = st.button("↺ Reset", width="stretch")
 
 if reset_clicked:
     st.session_state.inputs = dict(DEFAULTS)
@@ -117,7 +117,7 @@ if result is not None:
         "Category": [label for _, label, _ in SLIDER_SPECS],
         "Score": [inputs[key] for key, _, _ in SLIDER_SPECS],
     })
-    st.dataframe(df, hide_index=True, use_container_width=True)
+    st.dataframe(df, hide_index=True, width="stretch")
 
     positives, negatives = fs.analyze_contributions(inputs)
     pos_text = ", ".join(positives) if positives else "none"
@@ -184,7 +184,7 @@ if result is not None:
             height=350, margin=dict(l=10, r=10, t=30, b=10),
             legend=dict(orientation="h", yanchor="bottom", y=1.02),
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
         st.caption(
             f"The aggregated fuzzy output (red) is defuzzified into a single "
             f"crisp score of **{result.score:.2f}** using the centroid (center "
@@ -218,7 +218,7 @@ with st.expander("📈 Membership Functions"):
         xaxis_title="Rating", yaxis_title="Membership Degree",
         height=350, margin=dict(l=10, r=10, t=30, b=10),
     )
-    st.plotly_chart(fig_mf, use_container_width=True)
+    st.plotly_chart(fig_mf, width="stretch")
 
 # --------------------------------------------------------------------------- #
 # Sensitivity Analysis
@@ -243,7 +243,7 @@ with st.expander("📉 Sensitivity Analysis"):
         yaxis_title="Satisfaction Score",
         height=350, margin=dict(l=10, r=10, t=30, b=10),
     )
-    st.plotly_chart(fig_sens, use_container_width=True)
+    st.plotly_chart(fig_sens, width="stretch")
     if fs.INPUT_VARIABLES[sens_var]["reverse"]:
         st.caption("Notice that satisfaction generally **decreases** as waiting time increases.")
     else:
@@ -284,7 +284,7 @@ with st.expander("🧪 Membership Function Comparison (Triangular / Trapezoidal 
         height=420, margin=dict(l=10, r=10, t=30, b=10),
         legend=dict(font=dict(size=9)),
     )
-    st.plotly_chart(fig_cmp, use_container_width=True)
+    st.plotly_chart(fig_cmp, width="stretch")
     st.markdown(
         """
 **Shape and behaviour differences:**

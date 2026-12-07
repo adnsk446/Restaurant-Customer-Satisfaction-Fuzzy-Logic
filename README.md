@@ -320,13 +320,18 @@ to reproduce the test scenarios and waiting-time sensitivity check.
 # 📁 Project Structure
 
 ```text
-restaurant-fuzzy-project/
+Restaurant-Customer-Satisfaction-Fuzzy-Logic/
 │
 ├── app.py
 ├── fuzzy_system.py
 ├── tests.py
 ├── requirements.txt
 ├── README.md
+│
+├── data/
+│
+└── notebooks/
+    └── original_notebook.ipynb
 ```
 
 ### `app.py`
@@ -360,9 +365,9 @@ Contains the original research and experimentation with the fuzzy system and dif
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/restaurant-fuzzy-project.git
+git clone https://github.com/adnsk446/Restaurant-Customer-Satisfaction-Fuzzy-Logic.git
 
-cd restaurant-fuzzy-project
+cd Restaurant-Customer-Satisfaction-Fuzzy-Logic
 ```
 
 ## 2. Install Dependencies
